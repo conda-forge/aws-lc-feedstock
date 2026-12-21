@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.18.0"
+  version: "5.19.0"
 
 package:
   name: aws-lc
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/aws/aws-lc/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f42816a0882ad20bf6d510d5fbafc5976840aa1e6127736d2907ee41b0d06f13
+  sha256: c11806b5b53c781916d31e1e966ba68ee76d5c3ec30e0b11fab25702736a2929
   patches:
     - allow-dist-pkg-on-macos-and-windows.patch
 
